@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-luxury-cream text-luxury-black;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply inline-flex items-center justify-center bg-luxury-black text-luxury-cream px-6 py-3 rounded-sm font-medium tracking-wide transition-all duration-300 hover:bg-luxury-gold hover:text-luxury-black focus:outline-none focus:ring-2 focus:ring-luxury-gold focus:ring-offset-2 focus:ring-offset-luxury-cream;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center border border-luxury-gold text-luxury-black px-6 py-3 rounded-sm font-medium tracking-wide transition-all duration-300 hover:bg-luxury-gold hover:text-luxury-black focus:outline-none focus:ring-2 focus:ring-luxury-gold focus:ring-offset-2;
+    }
+
+    .btn-sm {
+        @apply px-4 py-2 text-sm;
+    }
+
+    .input-field {
+        @apply w-full rounded-sm border-luxury-gold/30 bg-white shadow-sm focus:border-luxury-gold focus:ring-luxury-gold text-sm;
+    }
+
+    .link-accent {
+        @apply text-luxury-gold hover:text-luxury-gold-dark transition-colors;
+    }
+
+    .section-heading {
+        @apply font-display text-3xl sm:text-4xl font-semibold tracking-tight text-luxury-black;
+    }
+
+    .section-subheading {
+        @apply text-sm uppercase tracking-[0.2em] text-luxury-gold font-medium;
+    }
+
+    .card-luxury {
+        @apply bg-white border border-luxury-gold/20 rounded-sm shadow-luxury transition-all duration-300 hover:shadow-luxury-lg hover:border-luxury-gold/40;
+    }
+
+    .badge-gold {
+        @apply inline-flex items-center px-3 py-1 rounded-sm text-xs font-medium bg-luxury-gold/15 text-luxury-gold-dark border border-luxury-gold/30;
+    }
+
+    .divider-gold {
+        @apply w-16 h-px bg-luxury-gold mx-auto;
+    }
+
+    .prose-luxury {
+        @apply prose prose-sm max-w-none prose-headings:font-display prose-headings:text-luxury-black prose-p:text-luxury-black/70 prose-a:text-luxury-gold prose-strong:text-luxury-black;
+    }
+}
